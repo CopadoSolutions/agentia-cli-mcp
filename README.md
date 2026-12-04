@@ -2,7 +2,7 @@
 
 Agentia Headless MCP server: ship Salesforce changes via Copado's governed pipeline from any agent.
 
-This repository is a public landing page for the official MCP Registry listing `com.copado/agentia-cli` (version 1.18.0). The Agentia CLI is closed-source and is distributed through npm as [`@copado/agentia-cli`](https://www.npmjs.com/package/@copado/agentia-cli). Documentation: <https://developer.copado.com/docs>.
+This repository is a public landing page for the official MCP Registry listing `com.copado/agentia-cli` (version 1.19.0). The Agentia CLI is closed-source and is distributed through npm as [`@copado/agentia-cli`](https://www.npmjs.com/package/@copado/agentia-cli). Documentation: <https://developer.copado.com/docs>.
 
 ## Prerequisite: store credentials
 
